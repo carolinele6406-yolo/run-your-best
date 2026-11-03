@@ -8,7 +8,7 @@ def get_weather(lat, lon, start_date, end_date):
               'longitude': lon,
               'start_date': start_date,
               'end_date': end_date,
-              'hourly': 'temperature_2m,precipitation,wind_speed_10m',
+              'hourly': 'temperature_2m,precipitation,relative_humidity_2m,wind_speed_10m',
               'timezone': 'America/New_York',
               'temperature_unit': 'fahrenheit',
               'wind_speed_unit': 'mph',
@@ -23,7 +23,8 @@ if __name__ == "__main__":
     data = get_weather(39.95, -75.17, "2025-10-01", "2026-09-30")
     print(len(data["hourly"]["time"]))
     print(data["hourly"]["time"][:3])
-    print(data["hourly"]["temperature_2m"][:3])   
+    print(data["hourly"]["temperature_2m"][:3])  
+    print(data["hourly"]["relative_humidity_2m"][:3])   
     print(data["hourly"]["precipitation"][:3]) 
     print(data["hourly"]["wind_speed_10m"][:3]) 
 
