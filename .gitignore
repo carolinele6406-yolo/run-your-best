@@ -1,3 +1,5 @@
 venv/
 raw_weather.json
 clean_weather.csv 
+clean_weather_data_set.csv
+.env
